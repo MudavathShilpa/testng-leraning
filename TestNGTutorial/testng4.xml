@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Loan Department">
+  <parameter name="URL" value="qaclickacademy.com"/>
+  <parameter name="APIKEY" value="123456"/>
+  <test name="Personal LOan">
+    <classes>
+      <class name="test.day1">
+        <methods>
+          <include name="name"></include>
+        </methods>
+      </class>
+    </classes>
+  </test>
+</suite> 
